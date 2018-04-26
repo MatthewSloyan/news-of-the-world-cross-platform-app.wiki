@@ -18,5 +18,7 @@ In the top left hand corner you will find the menu button which will slide out t
 To add a picture, you first select the "Add Picture" Menu Option, this will then open up your camera asking you for permission first to use it. Once granted you will be able to take a picture and confirm it if you're happy with it or deny it to take it again. You will be then given the option to edit your photo to a square 1:1 ratio. Once saved it will display the picture on the menu till it's retaken.
 
 ## Search Page
+At the top of the you'll find a search bar which allows the user to input either a country or a news provider. To swap between the two there is a toggle switch on the top right, by default it is set to "Search by country" but selecting it once changes it to "Search by news provider". If you're searching by country all you have to do is enter the country name for the main countries of the world and it will return news items based on your country if found. Some countries include United States, United Kingdom, France etc. To search by provider again all you have to do is enter the full name of your news provider you're looking to search for and with over 30000 options you have all the news you need at your fingertips. E.g Fox News, IGN, BBC News, RTE etc.
 
 ## Local News & Weather Page
+At the top of the page you are greeted with a display that shows your location, current weather description, temperature in Celsius and your coordinates. Based on this it will then display the news for the country you are currently in.
