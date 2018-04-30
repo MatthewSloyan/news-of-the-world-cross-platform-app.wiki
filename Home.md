@@ -1,15 +1,25 @@
-This application allows the user to access the news of the world with ease. There are multiple pages which will be described below along with how to use them.
+This application allows the user to access the news of the world with ease. I wanted it to be simple and easy to use but powerful. There are multiple pages which will be described below along with how to use them.
 
 ## Home Page
 The home page is the base for the application, all the pages will always go back to it when the return button is pressed. At the top you will be greeted with four inbuilt options (Ireland, UK, US and Business). If the user selects one of these options top news stories will be loaded depending on the selection. (E.g US = Top news stories from the United States) Also the default news that is loaded is top stories from Ireland.
 
 For every news element you have the option to slide it to the left to reveal a bookmark button. Once clicked this will save the current news item to the bookmarks page for later viewing.
 
+<img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Bookmark%20Ex.png"><br>
+
 On each page in the bottom right hand corner you will find a grey slide out fab which contains links to social media.
+
+<img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Social%20Media.png"><br>
 
 In the top right hand corner you will find and icon which once selected drops down a menu. On this menu is the option to easily change the number of news items displayed on refresh. The options are 5, 10, 15 and 20 and this option can also be found on the settings page too.
 
+<img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Popover.png"><br>
+
 In the top left hand corner you will find the menu button which will slide out the menu with the options and elements listed below. Each of the pages are detailed further below.
+
+<img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Main%20Menu.png"><br>
+
+<img src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Home.JPG"><br>
 
 * Profile picture - Only available on mobile devices.
 * User name - Only displayed once it's added in the settings page.
@@ -32,3 +42,8 @@ If you have saved a news element to your bookmarks (This is done by sliding a ne
 
 ## Settings Page
 You will be presented with three options, the first being how many news items you would like to display throughout the application. The selections include 5, 10, 15 and 20 (default) and only one can be selected at one time. The second setting is to change the colour for all elements of the application. The colour options include blue(default), green, red and grey. Lastly is the option to enter your name which is saved to the top of the main menu on the home page. Please note all of the settings are saved automatically when changed.
+
+## Features worth mentioning
+* The ability to search for news using over 30000 news providers or 28 different countries easily.
+* The ability to get your location to show local news and weather in one spot.
+* The ability to save any news item across the application to bookmarks so you can read it later.*
