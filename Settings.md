@@ -1,0 +1,4 @@
+## Settings Page
+You will be presented with three options, the first being how many news items you would like to display throughout the application. The selections include 5, 10, 15 and 20 (default) and only one can be selected at one time. The second setting is to change the colour for all elements of the application. The colour options include blue(default), green, red and grey. Lastly is the option to enter your name which is saved to the top of the main menu on the home page. Please note all of the settings are saved automatically when changed.
+
+<img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Settings.png"><br>
