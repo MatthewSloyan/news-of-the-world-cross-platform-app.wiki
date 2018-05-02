@@ -3,6 +3,8 @@ This application allows the user to access the news of the world with ease. I wa
 ## Home Page
 The home page is the base for the application, all the pages will always go back to it when the return button is pressed. At the top you will be greeted with four inbuilt options (Ireland, UK, US and Business). If the user selects one of these options top news stories will be loaded depending on the selection. (E.g US = Top news stories from the United States) Also the default news that is loaded is top stories from Ireland.
 
+For every displayed news item you will see a picture on the left (default icon displayed when unavailable) along with the title (link to the news website), a description and lastly the news provider.
+
 For every news element you have the option to slide it to the left to reveal a bookmark button. Once clicked this will save the current news item to the bookmarks page for later viewing.
 
 <img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Bookmark%20Ex.png"><br>
