@@ -35,6 +35,7 @@ Mobile view above and desktop view below.
 To add a picture, you first select the "Add Picture" Menu Option, this will then open up your camera asking you for permission first to use it. Once granted you will be able to take a picture and confirm it if you're happy with it or deny it to take it again. You will be then given the option to edit your photo to a square 1:1 ratio. Once saved it will display the picture on the menu till it's retaken.
 
 ## Features worth mentioning
+* The ability to save any news item across the application to bookmarks so you can read it later.
 * The ability to search for news using over 30000 news providers or 28 different countries easily.
 * The ability to get your location to show local news and weather in one spot.
-* The ability to save any news item across the application to bookmarks so you can read it later.*
+* The ability to change personalize the application to your needs, by changing the colour and news length easily.
