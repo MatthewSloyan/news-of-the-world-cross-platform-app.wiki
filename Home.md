@@ -19,6 +19,8 @@ In the top left hand corner you will find the menu button which will slide out t
 
 <img width="350" src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Main%20Menu.png"><br>
 
+Mobile view above and desktop view below.
+
 <img src="https://github.com/MatthewSloyan/Mobile-Applications-Development-Project/blob/master/Wiki%20Images/Home.JPG"><br>
 
 * Profile picture - Only available on mobile devices.
